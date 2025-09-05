@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-top: 40px;
+    font-family: 'Orbitron', Arial, sans-serif;
+    letter-spacing: 2px;
+    color: #222;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: inline-block;
+    margin: 30px;
+    vertical-align: top;
+}
+
+.console-name {
+    font-size: 2em;
+    font-family: 'Orbitron', 'Segoe UI', Arial, sans-serif;
+    color: #e63946;
+    margin-top: 10px;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 8px #2222;
+}
+/* Animated gradient background */
+.animated-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    z-index: -1;
+    background: linear-gradient(270deg, #2ecc40, #e63946, #457b9d, #f5f5f5);
+    background-size: 800% 800%;
+    animation: gradientMove 16s ease infinite;
+}
+@keyframes gradientMove {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+}
+.page-transition {
+    opacity: 0;
+    transition: opacity 0.6s;
+}
+.page-transition.visible {
+    opacity: 1;
+}
