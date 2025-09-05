@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FREE CONSOLE SHOP</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .purchase-btn {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 12px 32px;
+            background: #2ecc40;
+            color: #fff;
+            font-size: 1.2em;
+            font-family: 'Orbitron', Arial, sans-serif;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .purchase-btn:hover {
+            background: #27ae60;
+        }
+    </style>
+</head>
+<body>
+    <h1>FREE CONSOLE SHOP</h1>
+    <ul>
+        <li>
+            <a class="console-link" href="ps5.html">
+                <img src="https://media.ldlc.com/r1600/ld/products/00/06/17/73/LD0006177357.jpg" alt="PlayStation 5" width="200">
+                <div class="console-name">PlayStation 5</div>
+            </a>
+            <br>
+            <a class="purchase-btn" href="purchase.html?console=ps5">Purchase</a>
+        </li>
+        <li>
+            <a class="console-link" href="xbox-series-x.html">
+                <img src="https://m.media-amazon.com/images/I/61igALxr2pL._UF350,350_QL80_.jpg" alt="Xbox Series X" width="200">
+                <div class="console-name">Xbox Series X</div>
+            </a>
+            <br>
+            <a class="purchase-btn" href="purchase.html?console=xbox-series-x">Purchase</a>
+        </li>
+        <li>
+            <a class="console-link" href="nintendo-switch.html">
+                <img src="https://media.gamestop.com/i/gamestop/11095819?w=768&h=768&fmt=auto" alt="Nintendo Switch" width="200">
+                <div class="console-name">Nintendo Switch</div>
+            </a>
+            <br>
+            <a class="purchase-btn" href="purchase.html?console=nintendo-switch">Purchase</a>
+        </li>
+    </ul>
+    <script>
+function showPage() {
+    document.body.classList.add('page-transition');
+    setTimeout(function() {
+        document.body.classList.add('visible');
+    }, 10);
+}
+
+// Fade in on load and on browser navigation
+window.addEventListener('DOMContentLoaded', showPage);
+window.addEventListener('pageshow', showPage);
+
+document.querySelectorAll('a').forEach(function(link) {
+    if (link.target !== "_blank" && link.href && link.href.indexOf(location.hostname) !== -1) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.body.classList.remove('visible');
+            setTimeout(function() {
+                window.location = link.href;
+            }, 600);
+        });
+    }
+});
+</script>
+</body>
+<div class="animated-bg"></div>
+</html>

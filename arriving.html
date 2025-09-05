@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FREE CONSOLE SHOP - Arriving</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .arriving-message {
+            font-size: 2.5em;
+            color: #2ecc40;
+            font-family: 'Orbitron', Arial, sans-serif;
+            margin-top: 80px;
+            text-align: center;
+            text-shadow: 2px 2px 12px #2222;
+        }
+        .delivery-img {
+            display: block;
+            margin: 40px auto 0 auto;
+            max-width: 350px;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px #ccc;
+        }
+    </style>
+</head>
+<script>
+document.body.classList.add('page-transition');
+setTimeout(function() {
+    document.body.classList.add('visible');
+}, 10);
+
+document.querySelectorAll('a').forEach(function(link) {
+    if (link.target !== "_blank" && link.href && link.href.indexOf(location.hostname) !== -1) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.body.classList.remove('visible');
+            setTimeout(function() {
+                window.location = link.href;
+            }, 600);
+        });
+    }
+});
+</script>
+<script>
+</script>
+<script>
+function showPage() {
+    document.body.classList.add('page-transition');
+    setTimeout(function() {
+        document.body.classList.add('visible');
+    }, 10);
+}
+
+// Fade in on load and on browser navigation
+window.addEventListener('DOMContentLoaded', showPage);
+window.addEventListener('pageshow', showPage);
+
+document.querySelectorAll('a').forEach(function(link) {
+    if (link.target !== "_blank" && link.href && link.href.indexOf(location.hostname) !== -1) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.body.classList.remove('visible');
+            setTimeout(function() {
+                window.location = link.href;
+            }, 600);
+        });
+    }
+});
+</script>
+<body>
+    <div class="animated-bg"></div>
+    <div class="arriving-message">FREE CONSOLE ARRIVING TOMORROW TO YOUR HOUSE</div>
+    <img class="delivery-img" src="https://channelx.world/wp-content/uploads/2022/11/TikTok-crazy-over-Amazon-delivery.jpg" alt="Delivery Truck">
+    <a href="index.html" style="display:block; margin-top:40px; text-align:center;">&#8592; Back to FREE CONSOLE SHOP</a>

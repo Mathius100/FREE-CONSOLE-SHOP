@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nintendo Switch Details</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<script>
+function showPage() {
+    document.body.classList.add('page-transition');
+    setTimeout(function() {
+        document.body.classList.add('visible');
+    }, 10);
+}
+
+// Fade in on load and on browser navigation
+window.addEventListener('DOMContentLoaded', showPage);
+window.addEventListener('pageshow', showPage);
+
+document.querySelectorAll('a').forEach(function(link) {
+    if (link.target !== "_blank" && link.href && link.href.indexOf(location.hostname) !== -1) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.body.classList.remove('visible');
+            setTimeout(function() {
+                window.location = link.href;
+            }, 600);
+        });
+    }
+});
+</script>
+<body>
+    <div class="animated-bg"></div>
+    <h1>Nintendo Switch</h1>
+    <img src="https://media.gamestop.com/i/gamestop/11095819?w=768&h=768&fmt=auto" alt="Nintendo Switch" width="300">
+    <div style="max-width:600px; margin:30px auto; background:#fff; border-radius:10px; box-shadow:0 2px 12px #ccc; padding:30px; text-align:left;">
+        <h2>Description</h2>
+        <p>
+            The Nintendo Switch is a revolutionary hybrid console that can be played both at home and on the go. Its innovative design allows seamless switching between handheld and docked modes. The Switch features a diverse library of exclusive games, including Mario, Zelda, and Pokémon, and supports multiplayer gaming locally and online.
+        </p>
+        <h2>Specifications</h2>
+        <ul>
+            <li>CPU/GPU: NVIDIA Custom Tegra processor</li>
+            <li>RAM: 4GB LPDDR4</li>
+            <li>Storage: 32GB internal, expandable via microSD</li>
+            <li>Display: 6.2-inch LCD, 1280x720 (handheld)</li>
+            <li>Resolution: Up to 1080p (docked), 720p (handheld)</li>
+            <li>Battery Life: 4.5–9 hours (depending on usage)</li>
+            <li>Audio: Stereo speakers</li>
+            <li>Controller: Joy-Con controllers</li>
+        </ul>
+        <a href="index.html" style="display:block; margin-top:20px;">&#8592; Back to Showcase</a>

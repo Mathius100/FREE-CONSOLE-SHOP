@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PlayStation 5 Details</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>PlayStation 5</h1>
+    <img src="https://media.ldlc.com/r1600/ld/products/00/06/17/73/LD0006177357.jpg" alt="PlayStation 5" width="300">
+    <div style="max-width:600px; margin:30px auto; background:#fff; border-radius:10px; box-shadow:0 2px 12px #ccc; padding:30px; text-align:left;">
+        <h2>Description</h2>
+        <p>
+            The PlayStation 5 is Sony's flagship gaming console, designed for next-generation gaming experiences. It features a custom ultra-fast SSD for lightning-fast load times, ray tracing for realistic graphics, and immersive haptic feedback with the DualSense controller. The PS5 supports 4K gaming, 3D audio, and a wide range of exclusive titles.
+        </p>
+        <h2>Specifications</h2>
+        <ul>
+            <li>CPU: AMD Ryzen Zen 2, 8 cores/16 threads at 3.5GHz</li>
+            <li>GPU: AMD Radeon RDNA 2, 10.28 TFLOPS, Ray Tracing</li>
+            <li>RAM: 16GB GDDR6</li>
+            <li>Storage: 825GB NVMe SSD</li>
+            <li>Optical Drive: Ultra HD Blu-ray (66G/100G) ~10xCAV</li>
+            <li>Resolution: Up to 8K, 4K at 120Hz</li>
+            <li>Audio: Tempest 3D AudioTech</li>
+            <li>Controller: DualSense Wireless Controller</li>
+        </ul>
+        <a href="index.html" style="display:block; margin-top:20px;">&#8592; Back to Showcase</a>
+    </div>
+    <script>
+function showPage() {
+    document.body.classList.add('page-transition');
+    setTimeout(function() {
+        document.body.classList.add('visible');
+    }, 10);
+}
+
+// Fade in on load and on browser navigation
+window.addEventListener('DOMContentLoaded', showPage);
+window.addEventListener('pageshow', showPage);
+
+document.querySelectorAll('a').forEach(function(link) {
+    if (link.target !== "_blank" && link.href && link.href.indexOf(location.hostname) !== -1) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.body.classList.remove('visible');
+            setTimeout(function() {
+                window.location = link.href;
+            }, 600);
+        });
+    }
+});
+</script>
+</body>
+<div class="animated-bg"></div>
+</html>

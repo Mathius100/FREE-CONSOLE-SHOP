@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Xbox Series X Details</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Xbox Series X</h1>
+    <img src="https://m.media-amazon.com/images/I/61igALxr2pL._UF350,350_QL80_.jpg" alt="Xbox Series X" width="300">
+    <div style="max-width:600px; margin:30px auto; background:#fff; border-radius:10px; box-shadow:0 2px 12px #ccc; padding:30px; text-align:left;">
+        <h2>Description</h2>
+        <p>
+            The Xbox Series X is Microsoft's most powerful gaming console, engineered for speed and performance. It delivers true 4K gaming, fast load times, and seamless gameplay with its custom SSD and powerful hardware. The console supports backward compatibility for thousands of games and offers access to Xbox Game Pass for a vast library of titles.
+        </p>
+        <h2>Specifications</h2>
+        <ul>
+            <li>CPU: AMD Zen 2, 8 cores at 3.8GHz</li>
+            <li>GPU: AMD RDNA 2, 12 TFLOPS, Ray Tracing</li>
+            <li>RAM: 16GB GDDR6</li>
+            <li>Storage: 1TB NVMe SSD</li>
+            <li>Optical Drive: 4K UHD Blu-ray</li>
+            <li>Resolution: Up to 8K, 4K at 120Hz</li>
+            <li>Audio: Spatial Sound, Dolby Atmos</li>
+            <li>Controller: Xbox Wireless Controller</li>
+        </ul>
+        <a href="index.html" style="display:block; margin-top:20px;">&#8592; Back to Showcase</a>
+    </div>
+    <script>
+function showPage() {
+    document.body.classList.add('page-transition');
+    setTimeout(function() {
+        document.body.classList.add('visible');
+    }, 10);
+}
+
+// Fade in on load and on browser navigation
+window.addEventListener('DOMContentLoaded', showPage);
+window.addEventListener('pageshow', showPage);
+
+document.querySelectorAll('a').forEach(function(link) {
+    if (link.target !== "_blank" && link.href && link.href.indexOf(location.hostname) !== -1) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.body.classList.remove('visible');
+            setTimeout(function() {
+                window.location = link.href;
+            }, 600);
+        });
+    }
+});
+</script>
+</body>
+<div class="animated-bg"></div>
+</html>
